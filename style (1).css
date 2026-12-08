@@ -1,0 +1,33 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: "Roboto", sans-serif; }
+
+body { background: #fff; min-height: 100vh; display: flex; align-items: center; justify-content: center; }
+
+.frame { background: #eff1f5; width: 536px; height: 535px; max-width: 100%; display: flex; align-items: center; justify-content: center; }
+
+.card { background: #41065e; width: 307px; padding: 20px 16px 16px; border-radius: 14px; box-shadow: 0 24px 32px rgba(65, 6, 94, 0.25); }
+
+h1 { color: #fff; font-size: 22px; font-weight: 900; text-transform: uppercase; letter-spacing: 1.5px; padding-bottom: 4px; border-bottom: 1px solid #fff; margin-bottom: 20px; }
+
+label { display: block; color: #fff; font-size: 9px; font-weight: 700; text-transform: uppercase; margin-bottom: 6px; }
+
+#amount { width: 100%; height: 36px; border: none; border-radius: 6px; padding: 0 10px; font-size: 14px; font-weight: 500; color: #222; outline: none; margin-bottom: 16px; }
+
+.row { display: flex; align-items: flex-end; gap: 8px; }
+.col { flex: 1; }
+
+#swap { width: 25px; height: 25px; border: none; border-radius: 6px; background: #fff; display: flex; align-items: center; justify-content: center; cursor: pointer; margin-bottom: 5px; }
+
+.select { position: relative; }
+.select-btn { width: 100%; height: 34px; background: #fff; border: none; border-radius: 6px; padding: 0 8px; display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 700; color: #14213d; cursor: pointer; }
+.select-btn img, .select-list img { width: 20px; height: 14px; object-fit: cover; }
+.select-btn i { margin-left: auto; width: 6px; height: 6px; border-right: 1.5px solid #666; border-bottom: 1.5px solid #666; transform: rotate(45deg); }
+
+.select-list { display: none; position: absolute; top: 38px; left: 0; width: 100%; max-height: 160px; overflow-y: auto; background: #fff; border-radius: 6px; list-style: none; z-index: 10; box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25); }
+.select.open .select-list { display: block; }
+.select-list li { display: flex; align-items: center; gap: 8px; padding: 8px; font-size: 12px; font-weight: 700; color: #14213d; cursor: pointer; }
+.select-list li:hover { background: #eee; }
+
+#result { color: #fff; font-size: 10px; font-weight: 700; margin: 12px 0 18px 4px; min-height: 12px; }
+
+#get { width: 100%; height: 33px; border: none; border-radius: 6px; background: #e6d5ab; color: #222; font-size: 11px; font-weight: 700; text-transform: uppercase; cursor: pointer; }
+#get:hover { background: #dcc78f; }
